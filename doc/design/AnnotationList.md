@@ -88,7 +88,7 @@ The details element id is
 | --- | --- | --- |
 | Default | none | Raised surface background, 4px radius |
 | Hover | pointer over the row | Background darkened with 8% of the text colour |
-| Selected | the annotation is the selected one | Secondary accent container background and matching text colour |
+| Selected | the annotation is the selected one | Light mode: secondary accent container background and matching text colour. Dark mode: dark primary background and default text colour |
 | Not viewable | the annotation has no view controller on the current view | Label struck through |
 | Toggle on | lock / labels / visibility / info pressed | Primary container background, icon in the on primary container colour (through `aria-pressed="true"`) |
 | Empty group | no annotations | Italic "No annotation" in the secondary text colour |

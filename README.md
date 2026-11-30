@@ -16,6 +16,9 @@ dwv-react is not certified for diagnostic use. Released under GNU GPL-3.0 licens
  - `test`: run unit tests (watch mode)
  - `test-ci`: run unit tests once with coverage
  - `build`: build the demo for production
+ - `build-trunk`: build the demo in development mode for the `/dwv-react/demo/trunk` base path
+ - `build-stable`: build the demo for production for the `/dwv-react/demo/stable` base path
+ - `preview`: serve the demo build locally
  - `build-lib`: build the library (to `dist/dwv-react-lib/`)
 
 Unit tests use [Vitest](https://vitest.dev/) and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/).
@@ -75,7 +78,9 @@ The package is released under GPL-3.0, as dwv.
 dwv loads its web workers at runtime from `assets/workers/` relative to the page base URI.
 They are not bundled automatically: the `dwvWorkers` Vite plugin (`plugins/dwvWorkers.js`) serves them
 from the dwv package (`node_modules/dwv/dist/assets/workers`) in dev and copies them to
-`dist/dwv-react-app/assets/workers` in the build, so they always match the installed dwv version.
+`assets/workers/` in the build output (`dist/dwv-react-app/assets/workers` for the demo), so they
+always match the installed dwv version. Its `workersDir` option sets another source folder
+(for ex. `dwvWorkers({workersDir: 'path/to/workers'})`).
 An application embedding the viewer needs to serve them the same way: with Vite, use the
 plugin (`@ivmartel/dwv-react/vite-plugin`), otherwise copy `node_modules/dwv/dist/assets/workers` to
 `assets/workers/` next to the page. Since the path is relative to the page base URI, a page
