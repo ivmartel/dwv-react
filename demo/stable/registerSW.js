@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/dwv-react/demo/stable/sw.js', { scope: '/dwv-react/demo/stable/' })})}
