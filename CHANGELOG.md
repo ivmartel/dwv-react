@@ -65,7 +65,7 @@ application that uses it.
 
 ---
 
-## [v0.10.0](https://github.com/ivmartel/dwv-angular/releases/tag/v0.10.0) - 07/07/2025
+## [v0.10.0](https://github.com/ivmartel/dwv-react/releases/tag/v0.10.0) - 07/07/2025
 
 ### Changed
 
