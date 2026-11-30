@@ -4,7 +4,7 @@ Notable changes of dwv-react. The format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the
 project follows [Semantic Versioning](https://semver.org/).
 
-## [v0.11.0](https://github.com/ivmartel/dwv-react/releases/tag/v0.11.0) - **/**/2026
+## [v0.11.0](https://github.com/ivmartel/dwv-react/releases/tag/v0.11.0) - 30/11/2026
 
 The viewer is now published as an npm package, `@ivmartel/dwv-react`,
 exporting the `DwvViewer` component. The repository also contains a demo

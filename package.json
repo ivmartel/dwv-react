@@ -1,7 +1,7 @@
 {
   "name": "@ivmartel/dwv-react",
-  "version": "0.11.0-beta.0",
-  "description": "Medical viewer using DWV (DICOM Web Viewer) and React.",
+  "version": "0.11.0",
+  "description": "Medical viewer React component using DWV (DICOM Web Viewer).",
   "author": "ivmartel",
   "license": "GPL-3.0",
   "keywords": [
