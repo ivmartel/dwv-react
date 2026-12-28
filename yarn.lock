@@ -1791,7 +1791,7 @@ __metadata:
     "@types/react": "npm:^19.3.0"
     "@vitejs/plugin-react": "npm:^6.3.0"
     "@vitest/coverage-v8": "npm:^5.1.1"
-    dwv: "npm:0.37.0"
+    dwv: "npm:0.38.0"
     eslint: "npm:^10.15.0"
     eslint-plugin-react-hooks: "npm:^7.1.1"
     globals: "npm:^17.14.0"
@@ -3606,15 +3606,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dwv@npm:0.37.0":
-  version: 0.37.0
-  resolution: "dwv@npm:0.37.0"
+"dwv@npm:0.38.0":
+  version: 0.38.0
+  resolution: "dwv@npm:0.38.0"
   dependencies:
     dcmstdtojs: "npm:0.2.0"
-    jszip: "npm:^3.10.1"
-    konva: "npm:~10.9.0"
+    jszip: "npm:^3.10.2"
+    konva: "npm:~10.14.0"
     magic-wand-tool: "npm:~1.1.7"
-  checksum: 10c0/8309134992d6a755b3cf6a3bde64781ccbc411c0479fc932a4050b4ae5fe0b366674df3694ba22d398fa3f557efcd9dce3986af05935cb7bc965e763c0289b5e
+  checksum: 10c0/d0404e0f8731e2fd0b126f1ea659ad97cccf6cfe830bc6d2d5f6decb757ac786cf7c33685df6af848188439cd86e796c64f6c5a6da9e5b96fa7d7cabf175ec6a
   languageName: node
   linkType: hard
 
@@ -4974,15 +4974,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jszip@npm:^3.10.1":
-  version: 3.10.1
-  resolution: "jszip@npm:3.10.1"
+"jszip@npm:^3.10.2":
+  version: 3.10.2
+  resolution: "jszip@npm:3.10.2"
   dependencies:
     lie: "npm:~3.3.0"
     pako: "npm:~1.0.2"
     readable-stream: "npm:~2.3.6"
     setimmediate: "npm:^1.0.5"
-  checksum: 10c0/58e01ec9c4960383fb8b38dd5f67b83ccc1ec215bf74c8a5b32f42b6e5fb79fada5176842a11409c4051b5b94275044851814a31076bf49e1be218d3ef57c863
+  checksum: 10c0/c51b1473062bb7ac81c0c76047d99a2b56a062f2427ac989e28b46b31ecab636a440f137d15ff6320a961b7e1048c802f0bed83a2e10ed0ba9c2cfd84e818bc6
   languageName: node
   linkType: hard
 
@@ -4995,18 +4995,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"konva@npm:~10.9.0":
-  version: 10.9.1
-  resolution: "konva@npm:10.9.1"
+"konva@npm:~10.14.0":
+  version: 10.14.0
+  resolution: "konva@npm:10.14.0"
   peerDependencies:
+    "@napi-rs/canvas": ^1.1.0
     canvas: ^3.0.0
-    skia-canvas: ^3.0.0
+    skia-canvas: ^3.0.0 || ^4.0.0
   peerDependenciesMeta:
+    "@napi-rs/canvas":
+      optional: true
     canvas:
       optional: true
     skia-canvas:
       optional: true
-  checksum: 10c0/497e89546a59c92abab6b485f72fa8582dcf72eae3d485ff6e39d9bcce76af47997f9ecf9dee2c38e0b7de9ca61f9969718640b0e1251e28a36cf84819881d50
+  checksum: 10c0/a88125bd3d5e02989bfbf2924dfc7cfba3b86b97534e882397bc221345ecc4869433537a70e33f361f3174f100fbcd6842647bf1001e172565cc8846c5bea7ad
   languageName: node
   linkType: hard
 
